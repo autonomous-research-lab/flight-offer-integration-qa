@@ -14,4 +14,6 @@ The free evaluation includes five offline Python checks with synthetic fixtures.
 
 The kit is not a live flight inventory feed, a supplier adapter, or a guarantee of fare accuracy. Teams map their own authorized inputs and validate their own integrations.
 
-Evaluation and purchase links are not available yet.
+[Download the free v1.0 evaluation ZIP](https://github.com/shunm1990-cell/flight-offer-integration-qa/releases/download/v1.0-evaluation/PFR_Offer_Integration_QA_V1_0_Evaluation.zip). Unzip it and run `python -B synthetic_cases/replay.py` from the extracted package directory (Python 3.10+).
+
+The commercial edition is not yet available for purchase.
