@@ -14,7 +14,7 @@ Unzip and run `python3 -B acquisition_lab/exercise_procurement_lab.py` from the 
 
 ## What the commercial edition adds
 
-Offer and itinerary binding, directional baggage and fare rules, chronology, and price and fee evidence, plus an example input mapping, batch validator, regression checks and internal QA workflows. It is not a live fare feed, supplier adapter, provider certification or proof of market accuracy. Validate your own authorized inputs before production use. The commercial edition is not yet available for purchase.
+Offer and itinerary binding, directional baggage and fare rules, chronology, and price and fee evidence, plus an example input mapping, batch validator, regression checks and internal QA workflows. It is not a live fare feed, supplier adapter, provider certification or proof of market accuracy. Validate your own authorized inputs before production use. [Buy the commercial edition on Gumroad](https://shuniverse77.gumroad.com/l/enjhnz) ($299 USD; internal use by one purchasing legal entity).
 
 The [original five-case evaluation](https://github.com/shunm1990-cell/flight-offer-integration-qa/releases/download/v1.0-evaluation/PFR_Offer_Integration_QA_V1_0_Evaluation.zip) remains available for existing links.
 
