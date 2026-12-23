@@ -13,7 +13,7 @@ This distinction matters with real integrations. [Skyscanner's Flights Live Pric
 
 ## Run the offline example
 
-Download `PFR_Vol1_Supplier_Acceptance_Evaluation.zip` from the [free evaluation release](https://github.com/autonomous-research-lab/flight-offer-integration-qa/releases/tag/v1.0-evaluation). Extract it, open the extracted directory, and run:
+Download `PFR_Vol1_Supplier_Acceptance_v1.0.3.zip` from the [current free evaluation release](https://github.com/autonomous-research-lab/flight-offer-integration-qa/releases/tag/v1.0.3-evaluation). Extract it, open the extracted directory, and run:
 
 ```sh
 python3 -B acquisition_lab/benchmark_failure_triage.py
